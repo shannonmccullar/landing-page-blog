@@ -1,5 +1,7 @@
 # Landing Page & Blog
 
+BYOA Project 2: A landing page and Blog
+
 A clean, simple, fast, and capable landing page with blog built with Next.js, TypeScript, and Tailwind CSS.
 
 ## Features
@@ -137,4 +139,3 @@ MIT
 ## Support
 
 For issues or questions, please open an issue on GitHub.
-
